@@ -14,7 +14,7 @@
 * 용어2
   *용어2-1
 #문서 링크
-[test](https://github.com/seongho3327/command_hello_2
+[Test](https://github.com/seongho3327/command_hello_2
 
 [미생성 문서1] (https://github.com/seongho3327/command_hello_2/wiki/미생성)
 
